@@ -1,0 +1,5 @@
+pyTelegramBotAPI
+psutil
+flask
+requests
+gunicorn  # Added for web server
