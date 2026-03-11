@@ -44,11 +44,11 @@ def keep_alive():
 # --- End Flask Keep Alive ---
 
 # --- Configuration ---
-TOKEN = 'YOUR BOT TOKEN HERE'
-OWNER_ID = 6177293322
-ADMIN_ID = 6177293322
-YOUR_USERNAME = '@SajagOG'
-UPDATE_CHANNEL = 'https://t.me/+tPe2NhKqInA3OTdl'
+TOKEN = '8521196851:AAHfFlvh7_U5-yXLiP0Nw8Br-YsXtDNU8-4'
+OWNER_ID = 5746033674
+ADMIN_ID = 5746033674
+YOUR_USERNAME = '@lordemmy00'
+UPDATE_CHANNEL = 'https://t.me/+m4R2mbNfSeQ0ODA0'
 
 # Folder setup - using absolute paths
 BASE_DIR = os.path.abspath(os.path.dirname(__file__))
